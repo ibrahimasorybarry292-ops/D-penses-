@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Guide Installation — BARRY Budget</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:Georgia,serif;background:#fff8f0;color:#2c1810;min-height:100vh;}
+.header{background:linear-gradient(135deg,#8b1a1a,#b22222);color:#fff;padding:16px;text-align:center;}
+.header h1{font-size:20px;margin-bottom:4px;}
+.header p{font-size:12px;opacity:.8;}
+.page{padding:14px;}
+.card{background:#fff;border-radius:13px;margin-bottom:14px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.08);}
+.step-title{font-size:15px;font-weight:bold;color:#8b1a1a;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.step-num{background:#8b1a1a;color:#fff;border-radius:50%;width:26px;height:26px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:bold;flex-shrink:0;}
+.step-desc{font-size:13px;line-height:1.7;color:#555;}
+.step-desc strong{color:#2c1810;}
+.highlight{background:#fff3cd;border-left:4px solid #f0ad4e;padding:10px 12px;border-radius:8px;font-size:13px;margin:10px 0;}
+.highlight.vert{background:#d4edda;border-color:#28a745;}
+.highlight.rouge{background:#f8d7da;border-color:#dc3545;}
+.method-badge{display:inline-block;background:linear-gradient(135deg,#8b1a1a,#b22222);color:#fff;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:bold;margin-bottom:8px;}
+.method-badge.vert{background:linear-gradient(135deg,#1a6b3c,#27ae60);}
+.phone-img{text-align:center;font-size:48px;margin:10px 0;}
+.btn-link{display:block;background:linear-gradient(135deg,#1a6b3c,#27ae60);color:#fff;text-align:center;padding:13px;border-radius:10px;font-size:14px;font-weight:bold;text-decoration:none;margin-bottom:8px;}
+.btn-link.rouge{background:linear-gradient(135deg,#8b1a1a,#b22222);}
+.btn-link.or{background:linear-gradient(135deg,#b8860b,#c9a84c);}
+.sep{height:1px;background:#f0e0d0;margin:10px 0;}
+.faq-q{font-size:13px;font-weight:bold;color:#8b1a1a;margin-bottom:4px;}
+.faq-a{font-size:12px;color:#666;line-height:1.6;}
+.check{color:#1a6b3c;font-weight:bold;}
+.cross{color:#8b1a1a;font-weight:bold;}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>📱 Guide d'installation</h1>
+  <p>Budget Famille BARRY — Application mobile</p>
+</div>
+
+<div class="page">
+
+  <!-- MÉTHODE 1 : NETLIFY (RECOMMANDÉE) -->
+  <div class="card">
+    <div class="step-title">
+      <span class="step-num">⭐</span>
+      Méthode recommandée — Netlify (gratuit)
+    </div>
+    <span class="method-badge vert">✅ La plus simple</span>
+
+    <div class="highlight vert">
+      Cette méthode publie ton application sur Internet avec HTTPS automatique. C'est ce qu'il faut pour que Chrome permette l'installation.
+    </div>
+
+    <div style="margin-top:12px">
+      <div style="font-size:12px;font-weight:bold;color:#555;margin-bottom:6px">ÉTAPE 1 — Prépare le dossier</div>
+      <div class="step-desc">
+        1. Télécharge le fichier <strong>barry-depenses-v4.zip</strong><br/>
+        2. Dézipe-le → tu obtiens un dossier nommé <strong>"barry-depenses"</strong><br/>
+        3. Garde ce dossier sous la main
+      </div>
+
+      <div class="sep"></div>
+
+      <div style="font-size:12px;font-weight:bold;color:#555;margin-bottom:6px">ÉTAPE 2 — Crée un compte Netlify</div>
+      <div class="step-desc">
+        1. Va sur <strong>netlify.com</strong> depuis ton téléphone ou ordinateur<br/>
+        2. Clique <strong>"Sign up"</strong> → connecte-toi avec Google ou email<br/>
+        3. C'est <strong>100% gratuit</strong>, aucune carte bancaire nécessaire
+      </div>
+
+      <div class="sep"></div>
+
+      <div style="font-size:12px;font-weight:bold;color:#555;margin-bottom:6px">ÉTAPE 3 — Publie l'application</div>
+      <div class="step-desc">
+        1. Sur le tableau de bord Netlify, cherche la zone qui dit :<br/>
+        <strong style="background:#f0f0f0;padding:2px 6px;border-radius:4px;">"Drag and drop your site folder here"</strong><br/><br/>
+        2. <strong>Fais glisser le dossier "barry-depenses" entier</strong> dans cette zone<br/>
+        3. Attends 10-20 secondes → Netlify génère un lien comme :<br/>
+        <strong style="color:#1a6b3c">https://amazing-barry-123.netlify.app</strong>
+      </div>
+
+      <div class="sep"></div>
+
+      <div style="font-size:12px;font-weight:bold;color:#555;margin-bottom:6px">ÉTAPE 4 — Installe sur ton téléphone Android</div>
+      <div class="step-desc">
+        1. <strong>Ouvre Chrome</strong> sur ton téléphone Android<br/>
+        2. Tape le lien Netlify dans la barre d'adresse<br/>
+        3. Attend quelques secondes que la page charge complètement<br/>
+        4. Un bandeau s'affiche en bas : <strong>"Ajouter BARRY Budget à l'écran d'accueil"</strong><br/>
+        5. Si le bandeau n'apparaît pas → appuie sur <strong>⋮ (3 points)</strong> → <strong>"Installer l'application"</strong>
+      </div>
+    </div>
+
+    <div class="phone-img">📱✅</div>
+    <a href="https://netlify.com" class="btn-link">→ Ouvrir netlify.com</a>
+  </div>
+
+  <!-- MÉTHODE 2 : FICHIER LOCAL -->
+  <div class="card">
+    <div class="step-title">
+      <span class="step-num">2</span>
+      Méthode alternative — Fichier local
+    </div>
+    <span class="method-badge">📁 Sans internet</span>
+
+    <div class="highlight">
+      ⚠️ Avec cette méthode, l'application fonctionne mais ne s'installe <strong>pas officiellement</strong>. Elle s'ouvre comme un raccourci web.
+    </div>
+
+    <div class="step-desc" style="margin-top:10px">
+      1. Envoie le fichier <strong>index.html</strong> sur ton téléphone<br/>
+      &nbsp;&nbsp;&nbsp;(via WhatsApp, Bluetooth, câble USB, ou email)<br/><br/>
+      2. Dans le gestionnaire de fichiers, ouvre <strong>index.html</strong> avec <strong>Chrome</strong><br/><br/>
+      3. Appuie sur <strong>⋮ → "Ajouter à l'écran d'accueil"</strong><br/><br/>
+      4. Un raccourci apparaît sur ton écran principal
+    </div>
+  </div>
+
+  <!-- MÉTHODE 3 : IPHONE -->
+  <div class="card">
+    <div class="step-title">
+      <span class="step-num">3</span>
+      Sur iPhone (Safari)
+    </div>
+    <div class="step-desc">
+      1. Ouvre le lien Netlify dans <strong>Safari</strong> (pas Chrome)<br/><br/>
+      2. Appuie sur le bouton <strong>Partager</strong> 📤 (carré avec flèche vers le haut)<br/><br/>
+      3. Fais défiler et appuie sur <strong>"Sur l'écran d'accueil"</strong><br/><br/>
+      4. Appuie sur <strong>"Ajouter"</strong> en haut à droite<br/><br/>
+      5. L'icône 💰 apparaît sur ton écran
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="card">
+    <div class="step-title">
+      <span class="step-num">❓</span>
+      Questions fréquentes
+    </div>
+
+    <div class="faq-q">Pourquoi le bandeau Chrome n'apparaît pas ?</div>
+    <div class="faq-a" style="margin-bottom:12px">
+      Chrome exige que le site soit en <strong>HTTPS</strong>. Un fichier local (file://) ne satisfait pas cette condition. Il faut héberger l'app sur Netlify.
+    </div>
+
+    <div class="faq-q">Mes données sont-elles en sécurité ?</div>
+    <div class="faq-a" style="margin-bottom:12px">
+      <span class="check">✅ Oui.</span> Toutes les données (dépenses, épargnes) sont stockées <strong>uniquement sur ton téléphone</strong> dans la mémoire locale (localStorage). Elles ne sont jamais envoyées sur internet.
+    </div>
+
+    <div class="faq-q">Les données sont-elles perdues si je ferme l'app ?</div>
+    <div class="faq-a" style="margin-bottom:12px">
+      <span class="check">✅ Non.</span> Les données sont sauvegardées automatiquement à chaque saisie. Tu peux fermer et rouvrir l'app sans perdre quoi que ce soit.
+    </div>
+
+    <div class="faq-q">L'application fonctionne-t-elle sans internet ?</div>
+    <div class="faq-a" style="margin-bottom:12px">
+      <span class="check">✅ Oui</span>, une fois installée. Le Service Worker met tout en cache lors de la première visite.
+    </div>
+
+    <div class="faq-q">Comment sauvegarder mes données ?</div>
+    <div class="faq-a">
+      Utilise le bouton <strong>📥 Exporter Excel</strong> régulièrement pour avoir une copie de sauvegarde de tes données sur ton téléphone.
+    </div>
+  </div>
+
+  <a href="./index.html" class="btn-link rouge">← Retourner à l'application</a>
+
+</div>
+</body>
+</html>
